@@ -1,0 +1,27 @@
+ALGORITHM acheck point
+VAR
+    
+BEGIN
+    START
+2. Initialize counters:
+   char_count ← 0
+   word_count ← 0
+   vowel_count ← 0
+   
+3. Define vowels = "aeiouAEIOU"
+
+4. FOR each character in the sentence:
+   a. INCREMENT char_count by 1
+   
+   b. IF current character is in vowels:
+        INCREMENT vowel_count by 1
+   
+   c. IF current character is a space:
+        INCREMENT word_count by 1
+
+5. IF sentence is not empty:
+ INCREMENT word_count by 1  (for the last word)
+
+6. RETURN char_count, word_count, vowel_count
+
+END
